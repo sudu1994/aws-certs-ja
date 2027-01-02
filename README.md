@@ -20,7 +20,7 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 | **1** | **AI Practitioner (AIF-C01)** | 基礎 | **全員** | ✅ [aif-c01](aif-c01/README.md) |
 | 2 | Solutions Architect – Associate (SAA-C03) | アソシエイト | 全員。AWS 全体の設計を学ぶ | ✅ [saa-c03](saa-c03/README.md) |
 | 3 | Developer – Associate (DVA-C03) | アソシエイト | アプリ開発者 | ✅ [dva-c03](dva-c03/README.md) |
-| 4 | CloudOps Engineer – Associate (SOA-C03) | アソシエイト | 運用・インフラ担当 | 準備中 |
+| 4 | CloudOps Engineer – Associate (SOA-C03) | アソシエイト | 運用・インフラ担当 | ✅ [soa-c03](soa-c03/README.md) |
 | 5 | Data Engineer – Associate (DEA-C01) | アソシエイト | データ基盤担当 | 準備中 |
 | 6 | Machine Learning Engineer – Associate (MLA-C02) | アソシエイト | ML・AI エンジニア | 準備中 |
 | 7 | Security – Specialty (SCS-C03) | 専門 | セキュリティ担当 | 準備中 |
