@@ -22,7 +22,7 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 | 3 | Developer – Associate (DVA-C03) | アソシエイト | アプリ開発者 | ✅ [dva-c03](dva-c03/README.md) |
 | 4 | CloudOps Engineer – Associate (SOA-C03) | アソシエイト | 運用・インフラ担当 | ✅ [soa-c03](soa-c03/README.md) |
 | 5 | Data Engineer – Associate (DEA-C01) | アソシエイト | データ基盤担当 | 準備中 |
-| 6 | Machine Learning Engineer – Associate (MLA-C02) | アソシエイト | ML・AI エンジニア | 準備中 |
+| 6 | Machine Learning Engineer – Associate (MLA-C02) | アソシエイト | ML・AI エンジニア | ✅ [mla-c02](mla-c02/README.md) |
 | 7 | Security – Specialty (SCS-C03) | 専門 | セキュリティ担当 | 準備中 |
 | 8 | DevOps Engineer – Professional (DOP-C02) | プロ | DVA か SOA のあと | 準備中 |
 | 9 | Solutions Architect – Professional (SAP-C03) | プロ | SAA のあと | 準備中 |
