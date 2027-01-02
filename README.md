@@ -19,7 +19,7 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 |---|---|---|---|---|
 | **1** | **AI Practitioner (AIF-C01)** | 基礎 | **全員** | ✅ [aif-c01](aif-c01/README.md) |
 | 2 | Solutions Architect – Associate (SAA-C03) | アソシエイト | 全員。AWS 全体の設計を学ぶ | ✅ [saa-c03](saa-c03/README.md) |
-| 3 | Developer – Associate (DVA-C03) | アソシエイト | アプリ開発者 | 準備中 |
+| 3 | Developer – Associate (DVA-C03) | アソシエイト | アプリ開発者 | ✅ [dva-c03](dva-c03/README.md) |
 | 4 | CloudOps Engineer – Associate (SOA-C03) | アソシエイト | 運用・インフラ担当 | 準備中 |
 | 5 | Data Engineer – Associate (DEA-C01) | アソシエイト | データ基盤担当 | 準備中 |
 | 6 | Machine Learning Engineer – Associate (MLA-C02) | アソシエイト | ML・AI エンジニア | 準備中 |
@@ -43,7 +43,8 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 | Machine Learning Engineer – Associate | **切り替え中。** 現行の MLA-C01 は 2027 年 1 月 13 日が最終日です。改訂版は英語のみのベータ (ME1-C02) を受付中で、日本語は正式版 (MLA-C02) から提供される予定です。 |
 | AI Business Strategist | ベータ期間中です。日本語で受験できます。 |
 | Advanced Networking – Specialty (ANS-C01) | **2026 年 12 月 31 日で終了しました。** 新しく受験できないため、順番の表に入れていません。 |
-| Developer – Associate、Solutions Architect – Professional | AWS が改訂を案内しています。申し込み画面で試験コードを確認してください。 |
+| Developer – Associate | **DVA-C03 に切り替わりました。** DVA-C02 は 2026 年 11 月 30 日で終わり、12 月 1 日から DVA-C03 です。 |
+| Solutions Architect – Professional | AWS が改訂を案内しています。申し込み画面で試験コードを確認してください。 |
 
 日程は変わります。必ず [AWS 認定の公式サイト](https://aws.amazon.com/certification/) で最新情報を見てください。
 
