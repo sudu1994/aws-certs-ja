@@ -47,16 +47,18 @@ AI・機械学習・生成 AI の基礎と、それを支える AWS サービス
 | [04-responsible-ai.md](04-responsible-ai.md) | 分野 4：責任ある AI |
 | [05-security-governance.md](05-security-governance.md) | 分野 5：セキュリティとガバナンス |
 | [06-cheat-sheet.md](06-cheat-sheet.md) | 直前対策：早見表、混同しやすい組み合わせ、シナリオドリル |
-| [07-practice-questions.md](07-practice-questions.md) | 練習問題 40 問と解説 |
+| [07-practice-questions.md](07-practice-questions.md) | 練習問題 65 問と解説（本番と同じ問題数） |
+| [08-aws-essentials.md](08-aws-essentials.md) | AWS の基礎知識（EC2、S3、データベース、料金など）と、対象サービスの一覧 |
+| [09-scenarios.md](09-scenarios.md) | 総合シナリオ 8 つ。複数の知識を組み合わせて考える練習 |
 | [00-glossary.md](00-glossary.md) | 用語集（日本語と英語の対訳） |
 
 ## 勉強の進め方（3 週間の例）
 
 | 時期 | やること |
 |---|---|
-| 1 週目 | 分野 1 と 2 を読む。わからない言葉は用語集で確認する |
+| 1 週目 | AWS が初めてなら、先に 08 を読む。そのあと分野 1 と 2 を読む。わからない言葉は用語集で確認する |
 | 2 週目 | 分野 3 をじっくり読み、分野 4 と 5 を読む |
-| 3 週目 前半 | 練習問題を解く。間違えた問題は本文に戻って読み直す |
+| 3 週目 前半 | 総合シナリオと練習問題を解く。間違えた問題は本文に戻って読み直す |
 | 3 週目 後半 | チートシートのドリルを、答えを隠して繰り返す |
 | 前日 | チートシートだけを見て、早く寝る |
 
@@ -100,6 +102,11 @@ AIF-C01 の範囲も AWS のサービスも、2026 年に大きく変わりま�
 | Trusted Advisor の全項目には Business サポートが必要 | 現在は **Business Support+**、Enterprise Support、Unified Operations のいずれかです |
 | ナレッジベースのデータは必ず S3 を経由する | マネージド型は SharePoint、Confluence、Google Drive、OneDrive などにも接続できます |
 | リアルタイム推論のペイロードは約 6 MB | 現在のドキュメントでは **25 MB** までです |
+| Nova Canvas（画像）、Nova Reel（動画）を使う | AWS の一覧では、**2026 年 9 月 30 日**が提供終了日です。役割だけ覚えれば十分です |
+| 文章の生成に Titan Text を使う | 現在のモデル一覧にありません。埋め込み用の Titan は残っています |
+| Well-Architected の柱は 5 つ | **持続可能性**を加えた 6 つです |
+| Textract の Queries は 1 ページ 30 問まで | 非同期処理なら 30 問、**同期処理なら 15 問**です |
+| ベクトルデータベースの答えに MemoryDB がある | MemoryDB は、試験ガイドの一覧にありません |
 
 ## 公式リンク
 

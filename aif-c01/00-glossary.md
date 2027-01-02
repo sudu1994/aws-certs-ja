@@ -42,6 +42,18 @@
 | 投資対効果 | Return on investment (ROI) | 費用に見合う効果があったか |
 | コンピュータビジョン | Computer vision | 画像や動画を理解する技術 |
 | 自然言語処理 | Natural language processing (NLP) | 人間の言葉を扱う技術 |
+| 次元削減 | Dimensionality reduction | 項目数をまとめて減らす |
+| 誤差逆伝播 | Backpropagation | 間違いをもとに重みを直す方法 |
+| 正則化 | Regularization | 複雑になりすぎないよう抑える。過学習の対策 |
+| ドロップアウト | Dropout | 学習中に一部をランダムに休ませる。過学習の対策 |
+| 早期終了 | Early stopping | 過学習の前に学習を止める |
+| 学習率 | Learning rate | 1 回に重みを直す大きさ |
+| エポック | Epoch | 学習データを 1 周すること |
+| 汎化 | Generalization | 新しいデータにもうまく対応できること |
+| 話者の識別 | Speaker diarization | 誰が話したかを分ける |
+| インテント / スロット | Intent / Slot | 利用者がしたいこと / 聞き取る情報 |
+| カナリアリリース | Canary release | 一部の利用者だけで先に試す |
+| 継続的トレーニング | Continuous training (CT) | 新しいデータで自動的に再学習する |
 
 ## 生成 AI
 
@@ -63,6 +75,13 @@
 | オーケストレーション | Orchestration | 手順や担当を管理する |
 | モデルコンテキストプロトコル | Model Context Protocol (MCP) | AI とツールをつなぐ共通規格 |
 | コンテキストエンジニアリング | Context engineering | モデルに見せる情報全体の設計 |
+| コサイン類似度 | Cosine similarity | ベクトルの向きの近さ |
+| 潜在空間 | Latent space | モデルが特徴を内部で表している空間 |
+| 敵対的生成ネットワーク | Generative adversarial network (GAN) | 作る役と見破る役を競わせる |
+| 変分オートエンコーダ | Variational autoencoder (VAE) | 圧縮と復元でデータを作る |
+| プロンプトルーティング | Prompt routing | 質問に合うモデルへ振り分ける |
+| クロスリージョン推論 | Cross-Region inference | 複数のリージョンで処理を分散する |
+| ナレッジカットオフ | Knowledge cutoff | 学習したデータの最新の時点 |
 
 ## 基盤モデルの応用
 
@@ -90,6 +109,17 @@
 | 人間のフィードバックによる強化学習 | Reinforcement learning from human feedback (RLHF) | 人間の好みに合わせる |
 | LLM による評価 | LLM-as-a-judge | 別の LLM が採点する |
 | ベンチマークデータセット | Benchmark dataset | 比較のための共通問題 |
+| インコンテキスト学習 | In-context learning | プロンプトの例から、その場で学ばせる |
+| システムプロンプト | System prompt | 会話の前に決める役割とルール |
+| 貪欲法 | Greedy decoding | いつも最も確率の高い言葉を選ぶ |
+| 停止シーケンス | Stop sequence | 出たら生成を止める文字列 |
+| ハイブリッド検索 | Hybrid search | 意味とキーワードの両方で探す |
+| リランキング | Reranking | 検索結果を関連の高い順に並べ直す |
+| ハイジャック | Hijacking | 悪意のある指示でモデルを乗っ取る |
+| プロンプトリーキング | Prompt leaking | システムプロンプトなどを漏らす |
+| ドメイン適応 | Domain adaptation | 特定の分野に合わせる |
+| AI の評価による強化学習 | Reinforcement learning from AI feedback (RLAIF) | 人間の代わりに AI が評価する |
+| 報酬モデル | Reward model | 回答の良さを点数で予測する |
 
 ## 責任ある AI とセキュリティ
 
@@ -117,6 +147,16 @@
 | データレジデンシー | Data residency | データを置く場所の決まり |
 | 監査証跡 | Audit trail | 誰が何をしたかの記録 |
 | 脆弱性 | Vulnerability | 攻撃に使われうる弱点 |
+| 制御可能性 | Controllability | 人間が監視し、止められる |
+| 電子透かし | Watermark | AI が作ったことを示す目印 |
+| 知的財産 | Intellectual property (IP) | 著作権、特許など |
+| プライバシー強化技術 | Privacy-enhancing technologies (PETs) | 匿名化や差分プライバシーなど |
+| 差分プライバシー | Differential privacy | ノイズを加えて個人を守る |
+| データの来歴 | Data provenance | データの出所 |
+| 脅威の検出 | Threat detection | 攻撃や不審な動きを見つける |
+| 多層防御 | Defense in depth | 何重にも守る |
+| 事業提携契約 | Business Associate Addendum (BAA) | 米国の医療情報を扱うための AWS との契約 |
+| 部門をまたいだ | Cross-functional | 法務や技術などが一緒に取り組む |
 
 ## よく出る問題文
 
@@ -126,3 +166,7 @@
 | MOST cost-effectively | 最もコスト効率よく |
 | Which solution will meet these requirements? | この要件を満たすソリューションはどれですか。 |
 | (Choose two.) | （2 つ選択してください。） |
+| Which of the following is NOT ... ? | 次のうち、…ではないものはどれですか。（**否定に注意**） |
+| with minimal development effort | 開発の手間が最小になる方法で |
+| without retraining the model | モデルを再トレーニングせずに |
+| without traversing the public internet | インターネットを通らずに |
