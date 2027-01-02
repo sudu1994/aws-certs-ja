@@ -25,7 +25,7 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 | 6 | Machine Learning Engineer – Associate (MLA-C02) | アソシエイト | ML・AI エンジニア | ✅ [mla-c02](mla-c02/README.md) |
 | 7 | Security – Specialty (SCS-C03) | 専門 | セキュリティ担当 | 準備中 |
 | 8 | DevOps Engineer – Professional (DOP-C02) | プロ | DVA か SOA のあと | 準備中 |
-| 9 | Solutions Architect – Professional (SAP-C03) | プロ | SAA のあと | 準備中 |
+| 9 | Solutions Architect – Professional (SAP-C03) | プロ | SAA のあと | ✅ [sap-c03](sap-c03/README.md) |
 | 10 | Generative AI Developer – Professional (AIP-C01) | プロ | 生成 AI アプリの開発者 | 準備中 |
 | 別枠 | AI Business Strategist (AIB-C01) | ビジネス | 企画・営業・管理職。AIF の前後どちらでもよい | 準備中 |
 
@@ -44,7 +44,7 @@ AWS が決めた順番ではなく、このリポジトリとしての提案で�
 | AI Business Strategist | ベータ期間中です。日本語で受験できます。 |
 | Advanced Networking – Specialty (ANS-C01) | **2026 年 12 月 31 日で終了しました。** 新しく受験できないため、順番の表に入れていません。 |
 | Developer – Associate | **DVA-C03 に切り替わりました。** DVA-C02 は 2026 年 11 月 30 日で終わり、12 月 1 日から DVA-C03 です。 |
-| Solutions Architect – Professional | AWS が改訂を案内しています。申し込み画面で試験コードを確認してください。 |
+| Solutions Architect – Professional | **SAP-C03 に切り替わりました。** SAP-C02 は 2026 年 11 月 16 日で終わり、11 月 17 日から SAP-C03 です。 |
 
 日程は変わります。必ず [AWS 認定の公式サイト](https://aws.amazon.com/certification/) で最新情報を見てください。
 
